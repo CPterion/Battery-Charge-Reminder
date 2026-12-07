@@ -8,7 +8,7 @@ A small Windows program written in Java that reminds you when to plug in or unpl
 - Runs quietly from the system tray, with an **End reminder** menu.
 
 ## Requirements
-- Windows
+- Windows 10 or newer
 - Java 22 or newer
 
 ## Run
@@ -21,9 +21,8 @@ Close it by right-clicking the tray icon and selecting **End reminder**.
 Instead of manually running it everytime, you could do the following:
 - Create a shortcut of `BatteryChargeReminder.java`. Rename it to however you like.
 - Right-click on the created shortcut, then choose Properties.
-- Put `javaw --enable-native-access=ALL-UNNAMED BatteryChargeReminder.java` in Target then press OK.
-- Press `Win + R`, enter `shell:startup`.
-- Copy the shortcut in that folder.
+- Put `javaw --enable-native-access=ALL-UNNAMED BatteryChargeReminder.java` in Target then press OK. Copy the shortcut file.
+- Press `Win + R`, enter `shell:startup`. Paste the shortcut in that folder.
 
 ## Configuration
 Edit the constants at the top of `BatteryChargeReminder.java`:
@@ -32,8 +31,8 @@ Edit the constants at the top of `BatteryChargeReminder.java`:
 |---|---|---|
 | `LOW_BATTERY` | `25` | Remind to plug in at or below this % (on battery) |
 | `FULL_BATTERY` | `60` | Remind to unplug at or above this % (charging) |
-| `CHECK_INTERVAL_MS` | `5000` | How often the battery is checked in milliseconds |
-| `REMINDER_INTERVAL_MS` | `45000` | How often the alert sound repeats in milliseconds |
+| `CHECK_INTERVAL` | `5000` | How often the battery is checked in milliseconds |
+| `REMINDER_INTERVAL` | `45000` | How often the alert sound repeats in milliseconds |
 | `LOW_SOUND` | `low battery.mp3` | File name for the low battery alert |
 | `FULL_SOUND` | `battery full.mp3` | File name for the full battery alert |
 
